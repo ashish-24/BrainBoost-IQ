@@ -1,0 +1,38 @@
+<svg width="1440" height="820" viewBox="0 0 1440 820" xmlns="http://www.w3.org/2000/svg">
+<title>02-signup</title>
+<rect x="0" y="0" width="1440" height="820" fill="#F5F5F5"/>
+<text x="40" y="30" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">02 · Create Account</text>
+<rect x="510.0" y="70" width="420" height="560" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="10"/>
+<text x="720.0" y="120" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#333333" font-weight="700" text-anchor="middle">Create Your Account</text>
+<text x="540.0" y="160" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="start">First Name</text>
+<rect x="540.0" y="168" width="165.0" height="34" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="552.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#AAAAAA" font-weight="400" text-anchor="start"></text>
+<text x="735.0" y="160" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="start">Last Name</text>
+<rect x="735.0" y="168" width="165.0" height="34" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="747.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#AAAAAA" font-weight="400" text-anchor="start"></text>
+<text x="540.0" y="220" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="start">Email Address</text>
+<rect x="540.0" y="228" width="360" height="34" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="552.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#AAAAAA" font-weight="400" text-anchor="start"></text>
+<text x="540.0" y="280" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="start">Password</text>
+<rect x="540.0" y="288" width="360" height="34" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="552.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#AAAAAA" font-weight="400" text-anchor="start"></text>
+<text x="540.0" y="340" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="start">Age</text>
+<rect x="540.0" y="348" width="360" height="34" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="552.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#AAAAAA" font-weight="400" text-anchor="start">Select your age  ⌄</text>
+<rect x="540.0" y="398" width="14" height="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="562.0" y="410" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="start">I agree to the Terms of Service and Privacy Policy</text>
+<rect x="540.0" y="426" width="360" height="40" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="720.0" y="451.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Sign Up & Start Test</text>
+<text x="720.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#999999" font-weight="400" text-anchor="middle">or continue with</text>
+<rect x="540.0" y="500" width="165.0" height="34" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="622.5" y="522.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">G  Google</text>
+<rect x="735.0" y="500" width="165.0" height="34" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="817.5" y="522.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">f  Facebook</text>
+<text x="720.0" y="556" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#777777" font-weight="400" text-anchor="middle">Already have an account?  Sign in</text>
+<circle cx="580.0" cy="660" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="580.0" y="690" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="400" text-anchor="middle">Secure & Private</text>
+<circle cx="720.0" cy="660" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="720.0" y="690" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="400" text-anchor="middle">15 Min Test</text>
+<circle cx="860.0" cy="660" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="860.0" y="690" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="400" text-anchor="middle">Certified Results</text>
+</svg>

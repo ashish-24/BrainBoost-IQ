@@ -1,0 +1,83 @@
+<svg width="1440" height="1400" viewBox="0 0 1440 1400" xmlns="http://www.w3.org/2000/svg">
+<title>07-test-details</title>
+<rect x="0" y="0" width="1440" height="1400" fill="#F5F5F5"/>
+<text x="40" y="20" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">07 · Full Test Details</text>
+<rect x="0" y="40" width="1440" height="64" fill="#FAFAFA" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<circle cx="30" cy="72" r="10" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="50" y="77" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" font-weight="700" text-anchor="start">BrainBoost IQ</text>
+<rect x="600.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="690.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="780.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="870.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<circle cx="1400" cy="72" r="16" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="0" y="104" width="1440" height="140" fill="#3D3560" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<rect x="60" y="124" width="180" height="8" fill="#9C93D8" rx="4.0"/>
+<text x="60" y="174" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="start">Full Test Details</text>
+<rect x="60" y="196" width="300" height="8" fill="#9C93D8" rx="4.0"/>
+<rect x="1180" y="134" width="110" height="80" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="1235" y="169" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#333333" font-weight="700" text-anchor="middle">127</text>
+<text x="1235" y="189" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#666666" font-weight="400" text-anchor="middle">Overall</text>
+<rect x="1300" y="134" width="110" height="80" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="1355" y="169" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#333333" font-weight="700" text-anchor="middle">85th</text>
+<text x="1355" y="189" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#666666" font-weight="400" text-anchor="middle">Percentile</text>
+<rect x="60" y="264" width="1040" height="84" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90" cy="306" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="120" y="288" width="180" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="120" y="312" width="780" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="120" y="326" width="780" height="8" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<rect x="120" y="326" width="468.0" height="8" fill="#9A9A9A" stroke="None" stroke-width="0" rx="4"/>
+<text x="1060" y="306" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="end">20/25</text>
+<rect x="60" y="364" width="1040" height="84" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90" cy="406" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="120" y="388" width="180" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="120" y="412" width="780" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="120" y="426" width="780" height="8" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<rect x="120" y="426" width="468.0" height="8" fill="#9A9A9A" stroke="None" stroke-width="0" rx="4"/>
+<text x="1060" y="406" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="end">20/25</text>
+<rect x="60" y="464" width="1040" height="84" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90" cy="506" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="120" y="488" width="180" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="120" y="512" width="780" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="120" y="526" width="780" height="8" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<rect x="120" y="526" width="468.0" height="8" fill="#9A9A9A" stroke="None" stroke-width="0" rx="4"/>
+<text x="1060" y="506" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="end">20/25</text>
+<rect x="60" y="564" width="1040" height="84" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90" cy="606" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="120" y="588" width="180" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="120" y="612" width="780" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="120" y="626" width="780" height="8" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<rect x="120" y="626" width="468.0" height="8" fill="#9A9A9A" stroke="None" stroke-width="0" rx="4"/>
+<text x="1060" y="606" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="end">20/25</text>
+<rect x="60" y="664" width="1040" height="84" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90" cy="706" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="120" y="688" width="180" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="120" y="712" width="780" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="120" y="726" width="780" height="8" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<rect x="120" y="726" width="468.0" height="8" fill="#9A9A9A" stroke="None" stroke-width="0" rx="4"/>
+<text x="1060" y="706" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="end">20/25</text>
+<rect x="1140" y="264" width="240" height="240" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="1170" y="288" width="140" height="10" fill="#9A9A9A" rx="5.0"/>
+<circle cx="1260" cy="414" r="70" fill="#ECECEC" stroke="#9A9A9A"/>
+<text x="1260" y="419" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#333333" font-weight="700" text-anchor="middle">127</text>
+<rect x="1140" y="524" width="240" height="120" fill="#5B4CE0" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="1160" y="548" width="160" height="10" fill="#B9AFF0" rx="5.0"/>
+<rect x="1160" y="584" width="200" height="36" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="1260.0" y="607.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Download PDF</text>
+<rect x="0" y="784" width="1440" height="140" fill="#2E2E2E" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<text x="720.0" y="834" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">Ready to improve your score?</text>
+<rect x="560.0" y="864" width="150" height="38" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="635.0" y="888.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Retake Full Test</text>
+<rect x="730.0" y="864" width="150" height="38" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="805.0" y="888.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">Back to Dashboard</text>
+<rect x="0" y="964" width="1440" height="140" fill="#2E2E2E" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<rect x="30" y="994" width="140" height="10" fill="#777777" rx="5.0"/>
+<rect x="30.0" y="1034" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1054" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1074" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1034" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1054" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1074" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1034" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1054" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1074" width="80" height="8" fill="#555555" rx="4.0"/>
+</svg>

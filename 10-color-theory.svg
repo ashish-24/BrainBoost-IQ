@@ -1,0 +1,99 @@
+<svg width="1440" height="1200" viewBox="0 0 1440 1200" xmlns="http://www.w3.org/2000/svg">
+<title>10-color-theory</title>
+<rect x="0" y="0" width="1440" height="1200" fill="#F5F5F5"/>
+<text x="40" y="30" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">10 · Color Theory Reference</text>
+<rect x="60" y="70" width="220" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="110" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Brand &amp; neutrals</text>
+<rect x="60" y="130" width="140" height="80" fill="#5B4CE0" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="60" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Primary  #5B4CE0</text>
+<text x="60" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Buttons, links, active state</text>
+<rect x="225" y="130" width="140" height="80" fill="#3D3560" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="225" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Primary dark  #3D3560</text>
+<text x="225" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Hero / dark sections</text>
+<rect x="390" y="130" width="140" height="80" fill="#EDEBFB" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="390" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Primary tint 10%  #EDEBFB</text>
+<text x="390" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Subtle backgrounds</text>
+<rect x="555" y="130" width="140" height="80" fill="#2E2E2E" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="555" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Ink / footer  #2E2E2E</text>
+<text x="555" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Body text, footer bg</text>
+<rect x="720" y="130" width="140" height="80" fill="#666666" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="720" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Ink secondary  #666666</text>
+<text x="720" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Secondary text</text>
+<rect x="885" y="130" width="140" height="80" fill="#AAAAAA" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="885" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Ink muted  #AAAAAA</text>
+<text x="885" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Placeholder text — check contrast</text>
+<rect x="1050" y="130" width="140" height="80" fill="#F5F5F5" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="1050" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Surface  #F5F5F5</text>
+<text x="1050" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Page background</text>
+<rect x="1215" y="130" width="140" height="80" fill="#FFFFFF" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="1215" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Card  #FFFFFF</text>
+<text x="1215" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Card / panel background</text>
+<rect x="60" y="280" width="260" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="320" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Semantic colors — needs a legend on Results (see audit)</text>
+<rect x="60" y="340" width="140" height="80" fill="#1E7A34" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="60" y="436" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Success / Strength</text>
+<text x="60" y="452" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Category is above target</text>
+<rect x="225" y="340" width="140" height="80" fill="#B7791F" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="225" y="436" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Warning / Average</text>
+<text x="225" y="452" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Category is on par</text>
+<rect x="390" y="340" width="140" height="80" fill="#C0392B" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="390" y="436" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Danger / Needs work</text>
+<text x="390" y="452" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Category below target</text>
+<rect x="555" y="340" width="140" height="80" fill="#185FA5" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="555" y="436" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="700" text-anchor="start">Info</text>
+<text x="555" y="452" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Neutral callouts</text>
+<rect x="60" y="490" width="300" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="530" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Tint / shade ramp — primary purple</text>
+<rect x="60" y="550" width="90" height="60" fill="#F4F2FD" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="60" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#F4F2FD</text>
+<text x="60" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">10</text>
+<rect x="160" y="550" width="90" height="60" fill="#E3DFFA" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="160" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#E3DFFA</text>
+<text x="160" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">20</text>
+<rect x="260" y="550" width="90" height="60" fill="#C7BFF4" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="260" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#C7BFF4</text>
+<text x="260" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">30</text>
+<rect x="360" y="550" width="90" height="60" fill="#A99EEC" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="360" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#A99EEC</text>
+<text x="360" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">40</text>
+<rect x="460" y="550" width="90" height="60" fill="#8A7CE3" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="460" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#8A7CE3</text>
+<text x="460" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">50</text>
+<rect x="560" y="550" width="90" height="60" fill="#6B57DA" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="560" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#6B57DA</text>
+<text x="560" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">60</text>
+<rect x="660" y="550" width="90" height="60" fill="#5B4CE0" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="660" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#5B4CE0</text>
+<text x="660" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">70</text>
+<rect x="760" y="550" width="90" height="60" fill="#4A3FBF" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="760" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#4A3FBF</text>
+<text x="760" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">80</text>
+<rect x="860" y="550" width="90" height="60" fill="#372F8C" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="860" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#372F8C</text>
+<text x="860" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">90</text>
+<rect x="960" y="550" width="90" height="60" fill="#241F5C" stroke="#00000022" stroke-width="1" rx="4"/>
+<text x="960" y="626" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">#241F5C</text>
+<text x="960" y="640" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#AAAAAA" font-weight="400" text-anchor="start">100</text>
+<rect x="60" y="700" width="300" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="740" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Text-on-background contrast pairs (verify AA 4.5:1)</text>
+<rect x="60" y="760" width="280" height="70" fill="#FFFFFF" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="76" y="800" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2E2E2E" font-weight="600" text-anchor="start">Sample text</text>
+<text x="60" y="850" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Body text on card</text>
+<rect x="380" y="760" width="280" height="70" fill="#5B4CE0" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="396" y="800" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="start">Sample text</text>
+<text x="380" y="850" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">White text on primary — large text only</text>
+<rect x="700" y="760" width="280" height="70" fill="#3D3560" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="716" y="800" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="start">Sample text</text>
+<text x="700" y="850" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">White text on hero purple</text>
+<rect x="1020" y="760" width="280" height="70" fill="#F5F5F5" stroke="#00000022" stroke-width="1" rx="6"/>
+<text x="1036" y="800" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#AAAAAA" font-weight="600" text-anchor="start">Sample text</text>
+<text x="1020" y="850" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Placeholder gray on surface — FLAG: likely fails AA</text>
+<rect x="60" y="910" width="200" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="950" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">60 / 30 / 10 balance for this product</text>
+<rect x="60" y="974" width="540" height="40" fill="#F5F5F5" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="70" y="999" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" font-weight="400" text-anchor="start">60% — Surface &amp; neutrals</text>
+<rect x="600" y="974" width="270" height="40" fill="#2E2E2E" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="610" y="999" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#FFFFFF" font-weight="400" text-anchor="start">30% — Ink / text</text>
+<rect x="870" y="974" width="90" height="40" fill="#5B4CE0" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<text x="874" y="999" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#FFFFFF" font-weight="400" text-anchor="start">10%</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg width="1440" height="1150" viewBox="0 0 1440 1150" xmlns="http://www.w3.org/2000/svg">
+<title>11-typography-topology</title>
+<rect x="0" y="0" width="1440" height="1150" fill="#F5F5F5"/>
+<text x="40" y="30" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">11 · Typography &amp; Text Topology</text>
+<rect x="60" y="70" width="180" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="114" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#333333" font-weight="700" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="114" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Page title (H1) — 32px / 700</text>
+<text x="60" y="172" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#333333" font-weight="700" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="172" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Section title (H2) — 24px / 700</text>
+<text x="60" y="222" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333333" font-weight="700" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="222" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Card / block title (H3) — 18px / 700</text>
+<text x="60" y="266" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" font-weight="600" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Subtitle / label — 15px / 600</text>
+<text x="60" y="307" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" font-weight="400" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="307" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Body text — 14px / 400</text>
+<text x="60" y="347" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" font-weight="400" text-anchor="start">Aa Bb Cc 123</text>
+<text x="360" y="347" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#888888" font-weight="400" text-anchor="start">Caption / meta — 12px / 400</text>
+<rect x="60" y="405" width="320" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="445" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Fix: card title vs body needs more separation (see audit 5.2)</text>
+<rect x="60" y="475" width="340" height="120" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="80" y="505" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" font-weight="600" text-anchor="start">Card title — as-is</text>
+<rect x="80" y="525" width="300" height="7" fill="#B5B5B5" rx="3.5"/>
+<rect x="80" y="541" width="270" height="7" fill="#B5B5B5" rx="3.5"/>
+<text x="80" y="583" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#C0392B" font-weight="400" text-anchor="start">Title and body nearly same weight/color</text>
+<rect x="440" y="475" width="340" height="120" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="460" y="505" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" font-weight="700" text-anchor="start">Card title — fixed</text>
+<rect x="460" y="527" width="300" height="6" fill="#C7C7C7" rx="3.0"/>
+<rect x="460" y="541" width="270" height="6" fill="#C7C7C7" rx="3.0"/>
+<text x="460" y="583" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1E7A34" font-weight="400" text-anchor="start">18px/700 title vs 12px/400 body</text>
+<rect x="60" y="635" width="260" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="675" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">8px spacing scale — use multiples only</text>
+<rect x="60" y="705" width="4" height="4" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="60" y="725" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">4</text>
+<rect x="130" y="705" width="8" height="8" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="130" y="729" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">8</text>
+<rect x="200" y="705" width="12" height="12" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="200" y="733" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">12</text>
+<rect x="270" y="705" width="16" height="16" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="270" y="737" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">16</text>
+<rect x="340" y="705" width="24" height="24" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="340" y="745" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">24</text>
+<rect x="410" y="705" width="32" height="32" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="410" y="753" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">32</text>
+<rect x="480" y="705" width="48" height="48" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="480" y="769" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">48</text>
+<rect x="558" y="705" width="64" height="64" fill="#DFDFDF" stroke="#9A9A9A" stroke-width="1" rx="2"/>
+<text x="558" y="785" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">64</text>
+<rect x="60" y="805" width="320" height="20" fill="#9A9A9A" rx="3"/>
+<text x="60" y="845" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start">Text-box anatomy — used on every card in the system</text>
+<rect x="60" y="875" width="420" height="190" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="10"/>
+<circle cx="94" cy="909" r="14" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="120" y="905" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#888888" font-weight="400" text-anchor="start">Icon chip</text>
+<text x="80" y="955" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#333333" font-weight="700" text-anchor="start">Title (18/700)</text>
+<rect x="80" y="971" width="300" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="80" y="987" width="260" height="7" fill="#C7C7C7" rx="3.5"/>
+<text x="80" y="957" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#888888" font-weight="400" text-anchor="start">Body (12/400) ↓</text>
+<rect x="80" y="1025" width="110" height="30" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="135.0" y="1045.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">Action</text>
+<text x="210" y="1045" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#888888" font-weight="400" text-anchor="start">12–20px internal padding</text>
+</svg>

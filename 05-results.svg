@@ -1,0 +1,82 @@
+<svg width="1440" height="1250" viewBox="0 0 1440 1250" xmlns="http://www.w3.org/2000/svg">
+<title>05-results</title>
+<rect x="0" y="0" width="1440" height="1250" fill="#F5F5F5"/>
+<text x="40" y="20" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">05 · IQ Score Results</text>
+<rect x="0" y="40" width="1440" height="64" fill="#FAFAFA" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<circle cx="30" cy="72" r="10" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="50" y="77" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" font-weight="700" text-anchor="start">BrainBoost IQ</text>
+<rect x="600.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="690.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="780.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="870.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<circle cx="1400" cy="72" r="16" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="0" y="104" width="1440" height="320" fill="#4A3FBF" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<text x="720.0" y="154" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#CFCBFF" font-weight="700" text-anchor="middle">TEST COMPLETED</text>
+<text x="720.0" y="194" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle">Your IQ Score Results</text>
+<rect x="500.0" y="216" width="440" height="8" fill="#8880E8" rx="4.0"/>
+<rect x="405.0" y="254" width="150" height="110" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="480.0" y="284" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="middle">Overall IQ</text>
+<text x="480.0" y="324" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">127</text>
+<rect x="565.0" y="254" width="150" height="110" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="640.0" y="284" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="middle">Percentile</text>
+<text x="640.0" y="324" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">85th</text>
+<rect x="725.0" y="254" width="150" height="110" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="800.0" y="284" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="middle">Time</text>
+<text x="800.0" y="324" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">22:47</text>
+<rect x="885.0" y="254" width="150" height="110" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<text x="960.0" y="284" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" font-weight="600" text-anchor="middle">Accuracy</text>
+<text x="960.0" y="324" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">91%</text>
+<rect x="60" y="444" width="940" height="340" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="90" y="474" width="260" height="12" fill="#9A9A9A" rx="6.0"/>
+<rect x="90" y="514" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="514" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="514" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="546" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="546" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="546" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="578" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="578" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="578" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="610" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="610" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="610" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="642" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="642" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="642" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="674" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="674" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="674" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="706" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="706" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="706" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="90" y="738" width="120" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="230" y="738" width="660" height="10" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="5"/>
+<rect x="230" y="738" width="396.0" height="10" fill="#9A9A9A" stroke="None" stroke-width="0" rx="5"/>
+<rect x="1020" y="444" width="340" height="340" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="1050" y="474" width="150" height="12" fill="#9A9A9A" rx="6.0"/>
+<circle cx="1190" cy="624" r="80" fill="#ECECEC" stroke="#9A9A9A"/>
+<text x="1190" y="629" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#333333" font-weight="700" text-anchor="middle">127</text>
+<rect x="60" y="804" width="1060" height="240" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="90" y="834" width="220" height="12" fill="#9A9A9A" rx="6.0"/>
+<rect x="90" y="874" width="940" height="1" fill="#D0D0D0" rx="0.5"/>
+<circle cx="100" cy="954" r="50" fill="#ECECEC" stroke="#D0D0D0"/>
+<circle cx="380" cy="954" r="50" fill="#ECECEC" stroke="#D0D0D0"/>
+<circle cx="660" cy="954" r="50" fill="#ECECEC" stroke="#D0D0D0"/>
+<rect x="1140" y="804" width="240" height="240" fill="#5B4CE0" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<rect x="1170" y="834" width="160" height="12" fill="#B9AFF0" rx="6.0"/>
+<rect x="1170" y="874" width="180" height="36" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="1260.0" y="897.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Download PDF</text>
+<rect x="1170" y="918" width="180" height="36" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="1260.0" y="941.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">Share Results</text>
+<rect x="0" y="1064" width="1440" height="140" fill="#2E2E2E" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<rect x="30" y="1094" width="140" height="10" fill="#777777" rx="5.0"/>
+<rect x="30.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+</svg>

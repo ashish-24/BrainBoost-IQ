@@ -1,0 +1,67 @@
+<svg width="1440" height="1600" viewBox="0 0 1440 1600" xmlns="http://www.w3.org/2000/svg">
+<title>03-landing</title>
+<rect x="0" y="0" width="1440" height="1600" fill="#F5F5F5"/>
+<text x="40" y="20" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8C6CFF" font-weight="700" text-anchor="start">03 · Landing / Home</text>
+<rect x="0" y="40" width="1440" height="64" fill="#FAFAFA" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<circle cx="30" cy="72" r="10" fill="#DFDFDF" stroke="#9A9A9A"/>
+<text x="50" y="77" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" font-weight="700" text-anchor="start">BrainBoost IQ</text>
+<rect x="600.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="690.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="780.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="870.0" y="67" width="60" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="1300" y="56" width="110" height="32" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="1355.0" y="77.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Start Test</text>
+<rect x="60" y="174" width="420" height="26" fill="#9A9A9A" rx="3"/>
+<rect x="60" y="208" width="320" height="26" fill="#9A9A9A" rx="3"/>
+<rect x="60" y="254" width="420" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="60" y="272" width="380" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="60" y="304" width="140" height="40" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="130.0" y="329.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Start Free Test</text>
+<rect x="215" y="304" width="120" height="40" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" rx="6"/>
+<text x="275.0" y="329.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" font-weight="600" text-anchor="middle">Learn More</text>
+<rect x="800" y="144" width="580" height="300" fill="#ECECEC" stroke="#D0D0D0" stroke-width="1" rx="4"/>
+<line x1="800" y1="144" x2="1380" y2="444" stroke="#D0D0D0" stroke-width="1"/>
+<line x1="1380" y1="144" x2="800" y2="444" stroke="#D0D0D0" stroke-width="1"/>
+<text x="1090.0" y="299.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#999999" font-weight="400" text-anchor="middle">BRAIN GRAPHIC</text>
+<rect x="580.0" y="484" width="280" height="22" fill="#9A9A9A" rx="3"/>
+<rect x="500.0" y="518" width="440" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="60.0" y="564" width="420.0" height="150" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="90.0" cy="594" r="12" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="80.0" y="624" width="380.0" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="80.0" y="644" width="380.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="80.0" y="660" width="350.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="500.0" y="564" width="420.0" height="150" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="530.0" cy="594" r="12" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="520.0" y="624" width="380.0" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="520.0" y="644" width="380.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="520.0" y="660" width="350.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="940.0" y="564" width="420.0" height="150" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" rx="8"/>
+<circle cx="970.0" cy="594" r="12" fill="#DFDFDF" stroke="#9A9A9A"/>
+<rect x="960.0" y="624" width="380.0" height="10" fill="#9A9A9A" rx="5.0"/>
+<rect x="960.0" y="644" width="380.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="960.0" y="660" width="350.0" height="7" fill="#C7C7C7" rx="3.5"/>
+<rect x="0" y="754" width="1440" height="110" fill="#3D3D3D" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<text x="180.0" y="804" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">500K+</text>
+<rect x="140.0" y="818" width="80" height="7" fill="#888888" rx="3.5"/>
+<text x="540.0" y="804" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">195</text>
+<rect x="500.0" y="818" width="80" height="7" fill="#888888" rx="3.5"/>
+<text x="900.0" y="804" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">98%</text>
+<rect x="860.0" y="818" width="80" height="7" fill="#888888" rx="3.5"/>
+<text x="1260.0" y="804" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">4.9/5</text>
+<rect x="1220.0" y="818" width="80" height="7" fill="#888888" rx="3.5"/>
+<rect x="580.0" y="904" width="280" height="22" fill="#9A9A9A" rx="3"/>
+<rect x="520.0" y="938" width="400" height="8" fill="#C7C7C7" rx="4.0"/>
+<rect x="630.0" y="974" width="180" height="42" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" rx="6"/>
+<text x="720.0" y="1000.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle">Take the Test Now</text>
+<rect x="0" y="1064" width="1440" height="140" fill="#2E2E2E" stroke="#D0D0D0" stroke-width="1" rx="0"/>
+<rect x="30" y="1094" width="140" height="10" fill="#777777" rx="5.0"/>
+<rect x="30.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="30.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="490.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1134" width="100" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1154" width="80" height="8" fill="#555555" rx="4.0"/>
+<rect x="950.0" y="1174" width="80" height="8" fill="#555555" rx="4.0"/>
+</svg>
